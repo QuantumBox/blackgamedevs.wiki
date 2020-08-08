@@ -1,9 +1,9 @@
 ## The stack
 
-[Gatsby.js](https://www.gatsbyjs.org/) as a React framework. (Solves Pillar 1 and 3)
-[MDXjs](https://mdxjs.com/) as a Markdown rendering engine that allows us to interweave react components. (Solves Pillar 1, 2 and 3) 
-[Lunrjs](https://lunrjs.com/) as a static-site search indexer (Solves Pillar 4)
-[Framer Motion](https://www.framer.com/api/motion/) for the sauce and feel of the site. 
+* [Gatsby.js](https://www.gatsbyjs.org/) as a React framework. (Solves Pillar 1 and 3)
+* [MDXjs](https://mdxjs.com/) as a Markdown rendering engine that allows us to interweave react components. (Solves Pillar 1, 2 and 3) 
+* [Lunrjs](https://lunrjs.com/) as a static-site search indexer (Solves Pillar 4)
+* [Framer Motion](https://www.framer.com/api/motion/) for the sauce and feel of the site. 
 
 ## The directory
 
