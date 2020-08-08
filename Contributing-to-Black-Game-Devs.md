@@ -14,4 +14,4 @@ We made it easy to add a new person or company to the directory.
 4. Create and submit a pull request for us to review.
 
 ## Deploying
-If you have edit access to this repository, you can merge the branch into `main` after receiving two approvals by running `yarn deploy`.
+If you have edit access to this repository, you can merge the branch into `main` after receiving two approvals. Then, update the front-facing site by running `yarn deploy`. This will push an update to the `gh-pages` branch.
